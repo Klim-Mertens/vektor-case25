@@ -1,0 +1,14 @@
+# Секреты: токены и пароли только в .env, НИКОГДА не в репозитории
+.env
+.env.*
+!.env.example
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+# Результаты прогона (пример лежит в docs/)
+out/
+# macOS
+.DS_Store

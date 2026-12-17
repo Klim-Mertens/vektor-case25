@@ -1,0 +1,13 @@
+{
+  "_comment": "Параметры аванса задаёт банк. Деньги — в КОПЕЙКАХ (целые числа). Лимиты долей — целые проценты от суммы аванса.",
+  "advance_id": "AV-2027-0001",
+  "is_test": true,
+  "farmer": {"name": "ТЕСТ КФХ Иванов И.И.", "inn": "000000000184"},
+  "amount_kop": 300000000,
+  "start_date": "2027-03-01",
+  "expiry_date": "2027-06-30",
+  "allowed_categories": ["SEEDS", "FERTILIZERS", "CPP", "FUEL"],
+  "category_limit_pct": {"SEEDS": 40, "FERTILIZERS": 35, "CPP": 25, "FUEL": 30},
+  "max_single_payment_kop": 80000000,
+  "over_category_limit_action": "MANUAL_REVIEW"
+}
